@@ -7,3 +7,14 @@ def subtract(a, b):
 print("Калькулятор запущен")
 print("Сложение 5 + 3 =", add(5, 3))
 print("Вычитание 5 - 3 =", subtract(5, 3))
+
+def multiply(a, b):
+    return a * b
+
+def divide(a, b):
+    if b == 0:
+        return "Ошибка: на ноль делить нельзя"
+    return a / b
+
+print("Умножение 5 * 3 =", multiply(5, 3))
+print("Деление 6 / 2 =", divide(6, 2))
