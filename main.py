@@ -12,8 +12,7 @@ def multiply(a, b):
     return a * b
 
 def divide(a, b):
-    if b == 0:
-        return "Ошибка: на ноль делить нельзя"
+
     return a / b
 
 print("Умножение 5 * 3 =", multiply(5, 3))
