@@ -18,3 +18,14 @@ def divide(a, b):
 
 print("Умножение 5 * 3 =", multiply(5, 3))
 print("Деление 6 / 2 =", divide(6, 2))
+
+def power(a, b):
+
+    return a ** b
+
+def modulus(a, b):
+
+    return a % b
+
+print("Степень 2^3 =", power(2, 3))
+print("Остаток от деления 10 % 3 =", modulus(10, 3))
